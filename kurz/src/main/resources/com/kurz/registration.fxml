@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.Glow?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.text.Font?>
+
+
+<ScrollPane accessibleRole="PARENT" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.kurz.RegistrationController">
+   <content>
+      <BorderPane fx:id="borderPane" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308">
+         <center>
+            <AnchorPane fx:id="loginAnchorPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="679.0" prefWidth="403.0" stylesheets="@../../style.css">
+               <children>
+                  <Label layoutX="63.0" layoutY="54.0" prefHeight="40.0" prefWidth="197.0" text="Registration" textOverrun="CLIP">
+                     <font>
+                        <Font size="23.0" />
+                     </font>
+                     <effect>
+                        <Glow />
+                     </effect>
+                  </Label>
+                  <PasswordField fx:id="passwordField" layoutX="63.0" layoutY="261.0" prefHeight="26.0" prefWidth="300.0" />
+                  <Label layoutX="63.0" layoutY="243.0" text="password:" />
+                  <TextField fx:id="emailField" layoutX="63.0" layoutY="201.0" prefHeight="26.0" prefWidth="297.0" />
+                  <Label layoutX="62.0" layoutY="179.0" text="email:" />
+                  <TextField fx:id="usernameField" layoutX="63.0" layoutY="144.0" prefHeight="26.0" prefWidth="298.0" />
+                  <Label layoutX="62.0" layoutY="120.0" text="username:" />
+                  <Button fx:id="submitButton" layoutX="230.0" layoutY="587.0" mnemonicParsing="false" onAction="#submit" prefHeight="38.0" prefWidth="124.0" text="Submit" />
+                  <TextField fx:id="fullnameField" layoutX="66.0" layoutY="369.0" prefHeight="26.0" prefWidth="294.0" />
+                  <Label layoutX="66.0" layoutY="349.0" text="full name:" />
+                  <PasswordField fx:id="passwordRepeatField" layoutX="63.0" layoutY="312.0" prefHeight="26.0" prefWidth="297.0" promptText="repeat your password" />
+                  <Label layoutX="188.0" layoutY="71.0" prefHeight="16.0" prefWidth="61.0" text="Employee" />
+                  <ChoiceBox fx:id="jobtitleChoiceBox" layoutX="163.0" layoutY="463.0" prefHeight="26.0" prefWidth="194.0" />
+                  <Label layoutX="69.0" layoutY="467.0" text="job title:" />
+                  <TextField fx:id="phoneField" layoutX="62.0" layoutY="536.0" prefHeight="26.0" prefWidth="294.0" promptText="+996 (      )" />
+                  <Label layoutX="69.0" layoutY="509.0" text="phone:" />
+                  <Label fx:id="exceptionLabel" layoutX="236.0" layoutY="29.0" prefHeight="18.0" prefWidth="150.0" textFill="RED" />
+                  <Button layoutX="62.0" layoutY="599.0" mnemonicParsing="false" onAction="#switchToLogIn" text="&lt;- Log In" />
+               </children>
+            </AnchorPane>
+         </center>
+         <left>
+            <AnchorPane prefHeight="679.0" prefWidth="468.0" BorderPane.alignment="CENTER" />
+         </left>
+      </BorderPane>
+   </content>
+</ScrollPane>

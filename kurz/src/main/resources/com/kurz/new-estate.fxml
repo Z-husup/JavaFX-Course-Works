@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.ColorAdjust?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<ScrollPane fx:id="scrollPane" accessibleRole="PARENT" fitToHeight="true" fitToWidth="true" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.kurz.NewEstateController">
+   <content>
+      <BorderPane maxWidth="1.7976931348623157E308">
+         <center>
+            <AnchorPane fx:id="loginAnchorPane" maxHeight="1.7976931348623157E308" maxWidth="-Infinity" minHeight="-Infinity" prefHeight="674.0" prefWidth="926.0" style="-fx-border-radius: 1;" stylesheets="@../../style.css" BorderPane.alignment="CENTER">
+               <children>
+                  <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="200.0" layoutX="653.0" layoutY="186.0" stroke="#c9c9c9" strokeType="INSIDE" strokeWidth="0.2" width="200.0" />
+                  <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="200.0" layoutX="441.0" layoutY="186.0" stroke="#c9c9c9" strokeType="INSIDE" strokeWidth="0.2" width="200.0" />
+                  <ImageView fx:id="imageView2" fitHeight="186.0" fitWidth="196.0" layoutX="655.0" layoutY="193.0" pickOnBounds="true" />
+                  <ImageView fx:id="imageView1" fitHeight="186.0" fitWidth="196.0" layoutX="443.0" layoutY="193.0" pickOnBounds="true" />
+                  <Separator layoutX="14.0" layoutY="49.0" prefHeight="32.0" prefWidth="898.0" />
+                  <Label fx:id="usernameLabel" layoutX="675.0" layoutY="31.0" prefHeight="18.0" prefWidth="120.0" text="username*" />
+                  <Button fx:id="backButton" layoutX="26.0" layoutY="27.0" mnemonicParsing="false" onAction="#switchToLogIn" text="Back" />
+                  <Label layoutX="379.0" layoutY="-2.0" prefHeight="93.0" prefWidth="127.0" text="ESTATE" textFill="#29388f" textOverrun="LEADING_ELLIPSIS" underline="true">
+                     <font>
+                        <Font name="System Italic" size="40.0" />
+                     </font>
+                     <effect>
+                        <ColorAdjust brightness="0.55" contrast="1.0" hue="-0.54" saturation="0.26" />
+                     </effect>
+                  </Label>
+                  <Separator layoutX="14.0" layoutY="628.0" prefHeight="32.0" prefWidth="892.0" />
+                  <Label layoutX="37.0" layoutY="224.0" text="Type:">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="41.0" layoutY="286.0" text="Rooms number:">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="43.0" layoutY="258.0" text="Square meters:">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="estateNameLabel" layoutX="40.0" layoutY="82.0" prefHeight="6.0" prefWidth="310.0" text="Estate:">
+                     <font>
+                        <Font size="16.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="42.0" layoutY="318.0" text="Description:">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="41.0" layoutY="186.0" text="Address:">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <TextArea fx:id="descriptionTextField" layoutX="39.0" layoutY="354.0" prefHeight="203.0" prefWidth="366.0" wrapText="true" />
+                  <Button fx:id="toSellButton" layoutX="768.0" layoutY="568.0" mnemonicParsing="false" onAction="#createEstate" prefHeight="16.0" prefWidth="102.0" style="-fx-background-color: green; -fx-border-color: white;" text="Post" textFill="WHITE">
+                     <font>
+                        <Font size="19.0" />
+                     </font>
+                     <cursor>
+                        <Cursor fx:constant="OPEN_HAND" />
+                     </cursor>
+                  </Button>
+                  <Label layoutX="427.0" layoutY="123.0" text="Price:">
+                     <font>
+                        <Font size="28.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="monthLabel" layoutX="778.0" layoutY="109.0" prefHeight="18.0" prefWidth="83.0" text="Month:" visible="false">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <Spinner fx:id="rentMonth" layoutX="778.0" layoutY="130.0" prefHeight="26.0" prefWidth="58.0" visible="false" />
+                  <TextField fx:id="esatateNameField" layoutX="37.0" layoutY="109.0" prefHeight="26.0" prefWidth="370.0" />
+                  <TextField fx:id="addressField" layoutX="110.0" layoutY="184.0" prefHeight="26.0" prefWidth="299.0" />
+                  <Button fx:id="uploadImageButton" layoutX="487.0" layoutY="270.0" mnemonicParsing="false" onAction="#chooseImage" text="Upload Image" />
+                  <TextField fx:id="priceField" layoutX="513.0" layoutY="131.0" prefHeight="26.0" prefWidth="195.0" />
+                  <Label layoutX="721.0" layoutY="135.0" text="som" />
+                  <Label layoutX="335.0" layoutY="36.0" text="new" textOverrun="CLIP">
+                     <font>
+                        <Font name="System Italic" size="17.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="cityField" layoutX="111.0" layoutY="150.0" prefHeight="26.0" prefWidth="146.0" />
+                  <Label layoutX="40.0" layoutY="153.0" text="City:">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <ChoiceBox fx:id="typeChoiceBox" layoutX="89.0" layoutY="219.0" prefWidth="150.0" />
+                  <TextField fx:id="sizeField" layoutX="149.0" layoutY="253.0" />
+                  <TextField fx:id="roomsField" layoutX="149.0" layoutY="284.0" />
+                  <Button fx:id="uploadImageButton1" layoutX="699.0" layoutY="269.0" mnemonicParsing="false" onAction="#chooseImage1" text="Upload Image" />
+                  <Label fx:id="image1Label" layoutX="450.0" layoutY="338.0" prefHeight="18.0" prefWidth="182.0" wrapText="true" />
+                  <Label fx:id="image2Label" layoutX="662.0" layoutY="338.0" prefHeight="18.0" prefWidth="182.0" wrapText="true" />
+               </children>
+            </AnchorPane>
+         </center>
+      </BorderPane>
+   </content>
+</ScrollPane>

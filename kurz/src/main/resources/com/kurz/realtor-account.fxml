@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.effect.ColorAdjust?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.text.Font?>
+
+<ScrollPane fx:id="scrollPane" accessibleRole="PARENT" fitToHeight="true" fitToWidth="true" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.kurz.RealtorController">
+   <content>
+      <BorderPane maxWidth="1.7976931348623157E308">
+         <top>
+            <AnchorPane fx:id="loginAnchorPane" maxHeight="1.7976931348623157E308" maxWidth="-Infinity" minHeight="-Infinity" prefHeight="1133.0" prefWidth="926.0" style="-fx-border-radius: 1;" stylesheets="@../../style.css" BorderPane.alignment="CENTER">
+               <children>
+                  <Separator layoutX="14.0" layoutY="49.0" prefHeight="32.0" prefWidth="566.0" />
+                  <Button fx:id="logOutButton" layoutX="26.0" layoutY="27.0" mnemonicParsing="false" onAction="#switchToLogIn" text="Log Out" />
+                  <Label layoutX="379.0" layoutY="-2.0" prefHeight="93.0" prefWidth="127.0" text="ESTATE" textFill="#29388f" textOverrun="LEADING_ELLIPSIS" underline="true">
+                     <font>
+                        <Font name="System Italic" size="40.0" />
+                     </font>
+                     <effect>
+                        <ColorAdjust brightness="0.55" contrast="1.0" hue="-0.54" saturation="0.26" />
+                     </effect>
+                  </Label>
+                  <Label fx:id="monthLabel" layoutX="778.0" layoutY="109.0" prefHeight="18.0" prefWidth="83.0" text="Month:" visible="false">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <Spinner fx:id="rentMonth" layoutX="778.0" layoutY="130.0" prefHeight="26.0" prefWidth="58.0" visible="false" />
+                  <Label fx:id="usernameLabel" layoutX="744.0" layoutY="104.0" text="UserName">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="fullNameLabel" layoutX="744.0" layoutY="131.0" text="FullName">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="numberLabel" layoutX="744.0" layoutY="157.0" text="Number">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="emailLabel" layoutX="745.0" layoutY="183.0" text="Email">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="640.0" layoutY="37.0" text="PROFILER">
+                     <font>
+                        <Font size="22.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="743.0" layoutY="39.0" prefHeight="27.0" prefWidth="71.0" text="Realtor" textFill="#4437fc">
+                     <font>
+                        <Font size="19.0" />
+                     </font>
+                  </Label>
+                  <Separator layoutX="578.0" layoutY="78.0" orientation="VERTICAL" prefHeight="669.0" prefWidth="7.0" />
+                  <TableView fx:id="requestTable" layoutX="62.0" layoutY="136.0" onMouseClicked="#selectRequest" prefHeight="294.0" prefWidth="443.0">
+                     <columns>
+                        <TableColumn fx:id="customerColumn" prefWidth="96.0" text="Customer" />
+                        <TableColumn fx:id="estateColumn" prefWidth="111.0" text="Estate" />
+                        <TableColumn fx:id="addressColumn" prefWidth="123.0" text="Address" />
+                        <TableColumn fx:id="numberColumn" prefWidth="112.0" text="Number" />
+                     </columns>
+                  </TableView>
+                  <Label layoutX="60.0" layoutY="101.0" text="Requests to Realtor's services">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="627.0" layoutY="291.0" text="Estate:">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="628.0" layoutY="328.0" text="Price:">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="628.0" layoutY="366.0" text="Customer:">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="61.0" layoutY="482.0" text="Finished Transactions:">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="estateLabel" layoutX="720.0" layoutY="293.0" text="Label" />
+                  <Label fx:id="priceLabel" layoutX="720.0" layoutY="330.0" text="Label" />
+                  <Label fx:id="customerLabel" layoutX="720.0" layoutY="368.0" text="Label" />
+                  <Separator layoutX="29.0" layoutY="452.0" prefHeight="13.0" prefWidth="538.0" />
+                  <TableView fx:id="estatesTable" layoutX="60.0" layoutY="801.0" prefHeight="268.0" prefWidth="802.0">
+                     <columns>
+                        <TableColumn fx:id="allestateNameColumn" prefWidth="116.0" text="Estate" />
+                        <TableColumn fx:id="alltypeColumn" prefWidth="133.0" text="Type" />
+                        <TableColumn fx:id="allsizeColumn" prefWidth="81.0" text="Size (m^2)" />
+                        <TableColumn fx:id="allroomsColumn" prefWidth="70.0" text="Rooms" />
+                        <TableColumn fx:id="allpriceColumn" prefWidth="85.0" text="Price" />
+                        <TableColumn fx:id="allcityColumn" prefWidth="164.0" text="Address" />
+                        <TableColumn fx:id="alladdressColumn" prefWidth="152.0" text="City" />
+                     </columns>
+                  </TableView>
+                  <Label layoutX="640.0" layoutY="104.0" text="Username:">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="641.0" layoutY="131.0" text="Fullname:">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="640.0" layoutY="157.0" text="Number:">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="641.0" layoutY="183.0" text="Email:">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <Separator layoutX="600.0" layoutY="210.0" prefHeight="32.0" prefWidth="291.0" />
+                  <Label layoutX="62.0" layoutY="764.0" text="All estates">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="630.0" layoutY="251.0" text="Estate information">
+                     <font>
+                        <Font size="22.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="629.0" layoutY="442.0" text="Phone Number:">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="743.0" layoutY="443.0" text="+778556445665" textFill="#45c371">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="629.0" layoutY="400.0" text="Address:">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="addressLabel" layoutX="721.0" layoutY="403.0" text="Label" />
+                  <TableView fx:id="reportTable" layoutX="24.0" layoutY="524.0" prefHeight="214.0" prefWidth="537.0">
+                     <columns>
+                        <TableColumn fx:id="estateNameColumn" prefWidth="129.5999984741211" text="Estate" />
+                        <TableColumn fx:id="customerColumn1" prefWidth="126.39999389648438" text="Customer" />
+                        <TableColumn fx:id="priceColumn" prefWidth="139.99993896484375" text="Price" />
+                        <TableColumn fx:id="dateColumn1" minWidth="0.0" prefWidth="141.59995117187498" text="Date" />
+                     </columns>
+                  </TableView>
+                  <Button layoutX="623.0" layoutY="480.0" mnemonicParsing="false" onAction="#acceptButton" prefHeight="31.0" prefWidth="145.0" text="Accept" />
+               </children>
+            </AnchorPane>
+         </top>
+      </BorderPane>
+   </content>
+</ScrollPane>

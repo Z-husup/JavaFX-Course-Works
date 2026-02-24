@@ -1,0 +1,66 @@
+CREATE DATABASE db_estate;
+
+USE db_estate;
+
+CREATE TABLE `estate` (
+  `idestate` int NOT NULL AUTO_INCREMENT,
+  `estateName` varchar(45) NOT NULL,
+  `estateAddress` varchar(45) NOT NULL,
+  `estatePrice` int NOT NULL,
+  `estateStars` int NOT NULL,
+  `estatePricerID` int NOT NULL,
+  `estateOwnerID` int NOT NULL,
+  `estateSize` int NOT NULL,
+  `estateInfo` varchar(200) NOT NULL,
+  `estateType` varchar(25) NOT NULL,
+  `estateRooms` int NOT NULL,
+  `estateCity` varchar(45) NOT NULL,
+  `estatePostedDate` datetime NOT NULL,
+  `estateDescription` varchar(45) NOT NULL,
+  PRIMARY KEY (`idestate`)
+);
+
+CREATE TABLE `rent` (
+  `idrent` int NOT NULL AUTO_INCREMENT,
+  `rentName` varchar(45) NOT NULL,
+  `rentAddress` varchar(45) NOT NULL,
+  `rentPrice` int NOT NULL,
+  `rentStars` int NOT NULL,
+  `rentPricerID` int NOT NULL,
+  `rentOwnerID` int NOT NULL,
+  `rentSize` int NOT NULL,
+  `rentInfo` varchar(45) NOT NULL,
+  PRIMARY KEY (`idrent`)
+) ;
+
+CREATE TABLE `token` (
+  `idtoken` int NOT NULL AUTO_INCREMENT,
+  `token` varchar(45) NOT NULL,
+  `tokenExpirationTime` datetime NOT NULL,
+  `userID` int NOT NULL,
+  PRIMARY KEY (`idtoken`)
+) ;
+
+CREATE TABLE `user` (
+  `iduser` int NOT NULL AUTO_INCREMENT,
+  `userName` varchar(45) NOT NULL,
+  `userPassword` varchar(45) NOT NULL,
+  `userFullName` varchar(45) NOT NULL,
+  `userNumber` varchar(45) NOT NULL,
+  `userEMail` varchar(45) NOT NULL,
+  PRIMARY KEY (`iduser`)
+);
+
+CREATE TABLE `worker` (
+  `idworker` int NOT NULL AUTO_INCREMENT,
+  `workerName` varchar(25) NOT NULL,
+  `workerPassword` varchar(25) NOT NULL,
+  `workerFullName` varchar(45) NOT NULL,
+  `workerNumber` varchar(45) NOT NULL,
+  `workerEMail` varchar(45) NOT NULL,
+  `workerType` varchar(45) NOT NULL,
+  `workerSalary` int NOT NULL,
+  `workerAge` int NOT NULL,
+  `workerStatus` varchar(45) NOT NULL,
+  PRIMARY KEY (`idworker`)
+);
